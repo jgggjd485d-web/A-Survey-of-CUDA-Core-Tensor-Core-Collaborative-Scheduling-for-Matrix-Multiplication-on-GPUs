@@ -1,0 +1,14 @@
+	linux-vdso.so.1
+	libSpMM_API.so => libSpMM_API.so
+	libcublas.so.12 => libcublas.so.12
+	libcusparse.so.12 => libcusparse.so.12
+	librt.so.1 => librt.so.1
+	libpthread.so.0 => libpthread.so.0
+	libdl.so.2 => libdl.so.2
+	libstdc++.so.6 => libstdc++.so.6
+	libm.so.6 => libm.so.6
+	libgcc_s.so.1 => libgcc_s.so.1
+	libc.so.6 => libc.so.6
+	libcublasLt.so.12 => libcublasLt.so.12
+	libnvJitLink.so.12 => libnvJitLink.so.12
+	/lib/ld-linux-aarch64.so.1

@@ -1,0 +1,39 @@
+Wed Dec  2 11:53:48 UTC 2026
+host=[node removed] job=[job ID removed] CUDA_VISIBLE_DEVICES=0
+study_gpu=a100 m=8192 k=8192 split_k=7 arch=sm_80
+name, uuid, pci.bus_id, memory.total [MiB], driver_version, power.limit [W]
+NVIDIA A100-PCIE-40GB, [device ID removed], [bus ID removed], 40960 MiB, 535.104.12, 250.00 W
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2023 NVIDIA Corporation
+Built on Tue_Feb__7_19:32:53_PST_2023
+Cuda compilation tools, release 12.1, V12.1.66
+Build cuda_12.1.r12.1/compiler.32415258_0
+Running 40% control before the sweep
+Measuring N=8, requested sparsity=40%
+Measuring N=16, requested sparsity=40%
+Measuring N=32, requested sparsity=40%
+Measuring N=8, requested sparsity=25%
+Measuring N=16, requested sparsity=25%
+Measuring N=32, requested sparsity=25%
+Measuring N=8, requested sparsity=70%
+Measuring N=16, requested sparsity=70%
+Measuring N=32, requested sparsity=70%
+Measuring N=8, requested sparsity=30%
+Measuring N=16, requested sparsity=30%
+Measuring N=32, requested sparsity=30%
+Measuring N=8, requested sparsity=90%
+Measuring N=16, requested sparsity=90%
+Measuring N=32, requested sparsity=90%
+Measuring N=8, requested sparsity=35%
+Measuring N=16, requested sparsity=35%
+Measuring N=32, requested sparsity=35%
+Measuring N=8, requested sparsity=50%
+Measuring N=16, requested sparsity=50%
+Measuring N=32, requested sparsity=50%
+Measuring N=8, requested sparsity=80%
+Measuring N=16, requested sparsity=80%
+Measuring N=32, requested sparsity=80%
+Measuring N=8, requested sparsity=60%
+Measuring N=16, requested sparsity=60%
+Measuring N=32, requested sparsity=60%
+Wed Dec  2 11:57:29 UTC 2026

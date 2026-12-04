@@ -1,0 +1,17 @@
+Wed Dec  2 12:57:13 UTC 2026
+[node removed]
+slurm_job=[job ID removed] PCI_ID=[bus ID removed]
+name, uuid, pci.bus_id, driver_version, power.limit [W], memory.total [MiB], memory.used [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4090, [device ID removed], [bus ID removed], 550.90.07, 450.00 W, 23028 MiB, 1 MiB, 0 %
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2023 NVIDIA Corporation
+Built on Mon_Apr__3_17:16:06_PDT_2023
+Cuda compilation tools, release 12.1, V12.1.105
+Build cuda_12.1.r12.1/compiler.32688072_0
+gcc (GCC) 9.3.0
+libcublas.so.12.1.3.1
+c1fd3c6646e42071e1d8d067d06b81f9ea5b56f9e33ad595953b8ff0399caebe  run_a100.sh
+ed1f0b10fa4d3cfbcec72a239630b756aeceac823a03235faea04c86fe35e6f9  prepare_driver.py
+17c7e5197e6e086df3cd17bd0c54588940eda2faa1411dc9c3f3256cc9884065  near30.cu
+7c8aba0af6ddb60fa44a430c9b1cde3039d20b212e86a49a499799bef91ec24d  upstream.tar.gz
+No other compute clients detected before M=8192 at 2026-12-02T12:57:14Z.

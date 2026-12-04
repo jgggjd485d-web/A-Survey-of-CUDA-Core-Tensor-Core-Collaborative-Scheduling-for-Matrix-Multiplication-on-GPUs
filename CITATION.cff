@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this corpus, please cite the survey it accompanies.
+title: "CUDA Core / Tensor Core Collaborative GEMM Survey Corpus"
+authors:
+  - family-names: Zhang
+    given-names: Liting
+  - family-names: Wang
+    given-names: Yuzhu
+  - family-names: Li
+    given-names: Hongyu
+  - family-names: Liu
+    given-names: Pin
+  - family-names: Ji
+    given-names: Xiaohui
+  - family-names: Jiang
+    given-names: Jinrong
+version: 1.1.0
+license: CC-BY-4.0
+repository-code: https://github.com/Zhangiting0817/cc-tc-collaborative-gemm-survey
+preferred-citation:
+  type: article
+  title: "A Survey of CUDA Core–Tensor Core Collaborative Scheduling for Matrix Multiplication on GPUs"
+  authors:
+    - family-names: Zhang
+      given-names: Liting
+    - family-names: Wang
+      given-names: Yuzhu
+    - family-names: Li
+      given-names: Hongyu
+    - family-names: Liu
+      given-names: Pin
+    - family-names: Ji
+      given-names: Xiaohui
+    - family-names: Jiang
+      given-names: Jinrong
+  year: "2026"
+  journal: "Preprint"
